@@ -4,7 +4,11 @@
 
 Memora is a productivity application designed for students preparing for competitive examinations such as CA, UPSC, GATE, NEET, JEE, SSC, and other long-term exams. Instead of simply creating study schedules, Memora intelligently plans revision sessions based on the **1-3-7-21 spaced repetition method**, ensuring topics are reviewed before they are forgotten.
 
+<img width="1633" height="736" alt="image" src="https://github.com/user-attachments/assets/7b9363a2-9225-4e8d-bfa8-917c3bc32641" />
+
 The application helps students stay consistent, reduce revision stress, and maximize long-term memory retention through an intuitive and distraction-free interface.
+
+<img width="1636" height="737" alt="image" src="https://github.com/user-attachments/assets/07abecb1-44ab-4758-809d-6dae37bcf958" />
 
 ---
 
