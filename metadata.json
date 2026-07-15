@@ -1,0 +1,6 @@
+{
+  "name": "DayTracker",
+  "description": "A spaced repetition study plan tracker using the 1, 3, 7, and 21 days model with a split-screen calendar view.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
